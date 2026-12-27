@@ -1,0 +1,8 @@
+*.log
+__pycache__/
+*.pyc
+token.txt
+*-pass.txt
+*-key.txt
+*-token.txt
+last-request.json
